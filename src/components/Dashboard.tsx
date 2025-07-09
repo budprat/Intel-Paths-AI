@@ -161,7 +161,7 @@ const Dashboard = () => {
                             {path.difficulty}
                           </span>
                         </div>
-                        <Button size="sm" className="opacity-0 group-hover:opacity-100 transition-opacity">
+                        <Button size="sm" className="opacity-0 group-hover:opacity-100 transition-opacity" onClick={() => window.location.href = `/lesson/${path.id}`}>
                           <Play className="w-4 h-4 mr-1" />
                           Continue
                         </Button>
@@ -205,8 +205,8 @@ const Dashboard = () => {
                   <p className="text-sm text-muted-foreground">
                     Need help with a concept? Chat with your AI tutor for personalized assistance.
                   </p>
-                  <Button className="w-full">
-                    Start Chat Session
+                   <Button className="w-full" onClick={() => window.location.href = '/assessment/1'}>
+                    Take Assessment
                   </Button>
                 </CardContent>
               </Card>
